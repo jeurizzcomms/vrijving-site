@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vrijving. Nothing between you and the moment.</title>
+<meta name="description" content="Everyday objects for time together. The good kind of friction.">
+<meta property="og:title" content="Vrijving">
+<meta property="og:description" content="Nothing between you and the moment.">
+<meta property="og:image" content="https://vrijving.com/img/m1.jpg">
+<meta property="og:url" content="https://vrijving.com/">
+<link rel="canonical" href="https://vrijving.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121110'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='20' fill='%23ff5a1f' text-anchor='middle'%3Ev%3C/text%3E%3C/svg%3E">
+<meta name="claude:search" content="A one-page brand site for Vrijving, a house of everyday objects for time together. The mood is analog: direct-flash photos, film grain, wired earphones, CDs and point-and-shoot cameras. It argues for the good kind of friction, with signals from the analog revival (wired headphones, CDs, vinyl, Sony's Walkman headphones, The Offline Club) and a moodboard of field notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, direct, a little warm; says less than it could.
+   IDEA: field notes from an evening nobody filmed. The good kind of friction.
+   PICTURE: direct flash, grain, a white wire across a coat, a disc spinning.
+   COLOUR and TYPE: warm paper and night ink, one Walkman orange; Inter Tight for the mark, Plex Mono for labels like on a device.
+   LAYOUT: full-bleed photos, contact-sheet grid, data as printed labels. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f1ede4,#131210);--ink:light-dark(#171512,#eeeae0);--mute:light-dark(#6d675c,#a39d90);
+  --line:light-dark(#d8d1c3,#2e2b26);--panel:light-dark(#e7e1d4,#1c1a17);--night:#121110;--paper:#f1ede4;--sig:#ff5a1f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,56px);line-height:1.02;font-weight:700;letter-spacing:-.025em}
+p{margin:0}
+.label{font:500 12px/1.4 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.label b{color:var(--sig);font-weight:500}
+
+/* korrel over alles, zoals film */
+.grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:20;opacity:.07;mix-blend-mode:multiply}
+@media (prefers-color-scheme:dark){.grain{mix-blend-mode:screen;opacity:.06}}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px;gap:16px}
+.logo{font-family:"Inter Tight";font-weight:800;font-size:22px;letter-spacing:-.04em;text-decoration:none}
+.logo b{color:var(--sig)}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;font:500 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.08em}
+nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--ink)}
+
+/* hero */
+.mark{padding-block:clamp(36px,6vw,80px) clamp(20px,3vw,36px)}
+.word{font-family:"Inter Tight";font-weight:800;font-size:clamp(64px,17vw,250px);line-height:.82;letter-spacing:-.065em;display:flex;align-items:baseline;white-space:nowrap}
+.word .w{display:inline-block;color:var(--sig);animation:swap 2.4s .6s cubic-bezier(.7,0,.2,1) forwards;position:relative}
+.word .w::before{content:"w";position:absolute;left:0;color:var(--mute);animation:out 2.4s .6s cubic-bezier(.7,0,.2,1) forwards}
+.word .w span{opacity:0;animation:in 2.4s .6s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes out{0%,35%{opacity:1;transform:none}60%,100%{opacity:0;transform:translateY(-.25em)}}
+@keyframes in{0%,45%{opacity:0;transform:translateY(.25em)}70%,100%{opacity:1;transform:none}}
+@keyframes swap{to{color:var(--ink)}}
+.herorow{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-top:28px}
+.sig{font-family:"Inter Tight";font-weight:700;font-size:clamp(28px,4.2vw,56px);line-height:1.05;letter-spacing:-.025em;max-width:18ch}
+.hero-pic{position:relative;height:clamp(340px,72vh,820px)}
+.hero-pic figcaption{position:absolute;left:max(5vw,16px);bottom:18px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero-pic figcaption.label{color:#f1ede4}
+figure{margin:0}
+
+/* manifest */
+.manifest{background:var(--night);color:var(--paper);padding-block:clamp(64px,10vw,150px)}
+.manifest .label{color:#a39d90}
+.manifest h2{font-size:clamp(44px,8vw,120px);line-height:.92;letter-spacing:-.045em;margin-top:18px;max-width:12ch}
+.manifest h2 em{font-style:normal;color:var(--sig)}
+.manifest .body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);margin-top:clamp(36px,5vw,64px);align-items:end}
+.manifest p{font-size:clamp(19px,1.8vw,23px);line-height:1.45;max-width:36ch;color:#d9d4c8}
+.manifest .pic{aspect-ratio:16/9}
+
+/* signalen als apparaatlabels */
+.band{padding-block:clamp(56px,8vw,120px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.head p{max-width:42ch;color:var(--mute)}
+.signals{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));border-top:1px solid var(--ink)}
+.signals li{padding:22px 20px 24px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.signals li+li{padding-left:20px;border-left:1px solid var(--line)}
+.num{font-family:"Inter Tight";font-weight:800;font-size:clamp(44px,5vw,64px);line-height:.9;letter-spacing:-.04em}
+.num small{font-size:.45em;letter-spacing:-.01em}
+.signals p{font-size:16px;line-height:1.45}
+.signals .label{margin-top:auto}
+
+/* moodboard als contactvel */
+.sheet{background:var(--panel)}
+.contact{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.contact figure{display:flex;flex-direction:column;gap:8px}
+.contact .f{overflow:hidden;background:#000}
+.contact img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.contact figure:hover img{transform:scale(1.03)}
+.c1{grid-column:span 5}.c1 .f{aspect-ratio:4/5}
+.c2{grid-column:span 4}.c2 .f{aspect-ratio:4/5}
+.c3{grid-column:span 3;align-self:end}.c3 .f{aspect-ratio:1/1}
+.c4{grid-column:span 7}.c4 .f{aspect-ratio:16/9}
+.c5{grid-column:span 5}.c5 .f{aspect-ratio:4/3.4}
+.c6{grid-column:span 4;grid-row:span 1}.c6 .f{aspect-ratio:4/5}
+
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.split .pic{aspect-ratio:4/5}
+.copy p+p{margin-top:16px}
+.copy p{max-width:44ch}
+.copy h2+.lead{margin-top:18px}
+.copy .lead{font-family:"Inter Tight";font-size:clamp(24px,2.6vw,32px);line-height:1.2;font-weight:500;letter-spacing:-.01em;margin-bottom:20px}
+.rules{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid var(--ink);counter-reset:r}
+.rules li{padding:12px 0;border-bottom:1px solid var(--line);font-weight:500;display:flex;gap:16px;counter-increment:r}
+.rules li::before{content:"0" counter(r);font:500 12px/2.1 "IBM Plex Mono",monospace;color:var(--sig)}
+
+.namesec{background:var(--panel)}
+.name{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.pair{font-family:"Inter Tight";font-weight:800;font-size:clamp(44px,7vw,96px);line-height:1;letter-spacing:-.05em}
+.pair .old{color:var(--mute)}
+.pair .old s{text-decoration-thickness:.07em;text-decoration-color:var(--sig)}
+.pair .new b{color:var(--sig)}
+.pair small{display:block;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:8px 0 22px}
+
+.objects{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.objects .pic{aspect-ratio:1/1;background:var(--panel)}
+
+footer{background:var(--night);color:var(--paper);padding-block:clamp(56px,8vw,110px) 40px}
+footer h2{color:var(--paper)}
+.founder{margin-top:14px;font-size:19px;color:#d9d4c8;max-width:44ch}
+.mail{display:inline-flex;align-items:center;gap:12px;margin-top:28px;flex-wrap:wrap}
+.mail span{font-family:"Inter Tight";font-size:clamp(22px,3vw,34px);font-weight:700;letter-spacing:-.02em}
+.mail button{font:500 13px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.06em;background:var(--sig);color:#111;border:0;border-radius:999px;padding:12px 20px;min-height:44px;cursor:pointer}
+.fine{margin-top:72px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fine .label{color:#8f897c}
+
+@media (max-width:860px){
+  nav ul{display:none}
+  .split,.name,.objects,.manifest .body{grid-template-columns:1fr}
+  .objects .copy{order:2}
+  .contact{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contact figure{grid-column:span 1!important}
+  .c4{grid-column:span 2!important}
+  .signals li+li{border-left:0;padding-left:0}
+}
+@media (prefers-reduced-motion:reduce){.word .w,.word .w::before,.word .w span{animation:none}.word .w::before{opacity:0}.word .w span{opacity:1}.word .w{color:var(--ink)}.contact img{transition:none}}
+</style>
+</head>
+<body>
+<svg class="grain" aria-hidden="true"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><b>v</b>rijving</a>
+    <ul><li><a href="#friction">Friction</a></li><li><a href="#signals">Signals</a></li><li><a href="#notes">Field notes</a></li><li><a href="#objects">Objects</a></li><li><a href="#contact">Contact</a></li></ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap mark">
+    <h1 class="word" aria-label="vrijving"><span class="w" aria-hidden="true"><span>v</span></span><span aria-hidden="true">rijving</span></h1>
+    <div class="herorow">
+      <p class="sig">Nothing between you and the moment.</p>
+      <p class="label">Everyday objects for time together. <b>Est. 2026</b>, the Netherlands</p>
+    </div>
+  </div>
+  <figure class="hero-pic"><img src="img/m1.jpg" alt="Three friends laughing around a kitchen table at night, lit by a camera flash, one holding a compact camera, cards on the table, no phones"><figcaption class="label">Fig. 01: kitchen table, flash on, phones elsewhere</figcaption></figure>
+</header>
+
+<section class="manifest" id="friction" aria-labelledby="fr-h">
+  <div class="wrap">
+    <p class="label">Manifesto</p>
+    <h2 id="fr-h">The good kind of <em>friction.</em></h2>
+    <div class="body">
+      <div>
+        <p>A generation raised on screens is choosing wires again. Discs. Shutters. Cash in a pocket instead of a phone in a hand.</p>
+        <p style="margin-top:18px">Not out of nostalgia. Because a little friction you choose keeps the moment yours. The screen is the friction we take out. The rest we make beautiful.</p>
+      </div>
+      <div class="pic"><img src="img/m3.jpg" alt="Portable CD player with a disc, CD cases, a record sleeve, wired headphones and a bank card with coins on a wooden floor" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="signals" aria-labelledby="sig-h">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="label">What we see</p><h2 id="sig-h" style="margin-top:12px">Signals, not nostalgia.</h2></div>
+      <p>People are not going back. They are choosing what gets between them and the moment.</p>
+    </div>
+    <ul class="signals">
+      <li><span class="num">+20<small>%</small></span><p>Wired headphone revenue in early 2026, after five years of decline.</p><span class="label">Circana, Feb 2026</span></li>
+      <li><span class="num">1979</span><p>Sony brings back its Walkman headphones. Wired. No charging, no pairing.</p><span class="label">Sony MDR-3R, Nov 2026</span></li>
+      <li><span class="num">+16<small>%</small></span><p>CD sales in the US in the first half of 2026, led by younger listeners.</p><span class="label">Luminate, midyear 2026</span></li>
+      <li><span class="num">19<small> yrs</small></span><p>Vinyl sales have grown every year in the US since 2006.</p><span class="label">Luminate, 2025</span></li>
+      <li><span class="num">300</span><p>People, no phones, one church in Amsterdam. Sold out.</p><span class="label">The Offline Club, 2024</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sheet" id="notes" aria-labelledby="notes-h">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="label">Field notes</p><h2 id="notes-h" style="margin-top:12px">What it feels like.</h2></div>
+      <p>A white wire across a coat. A disc that spins. A flash that blinds everyone for a second, and a photo nobody posts.</p>
+    </div>
+    <div class="contact">
+      <figure class="c1"><div class="f"><img src="img/m2.jpg" alt="Young woman on a tram looking out of the window, white wired earphones over her coat" loading="lazy"></div><figcaption class="label">02 Tram, wired</figcaption></figure>
+      <figure class="c2"><div class="f"><img src="img/m4.jpg" alt="A wicker basket full of smartphones by the front door while friends sit down to dinner by candlelight" loading="lazy"></div><figcaption class="label">03 The basket by the door</figcaption></figure>
+      <figure class="c3"><div class="f"><img src="img/v1.jpg" alt="Friends laughing around a long wooden table outdoors at dusk" loading="lazy"></div><figcaption class="label">04 Long table, late</figcaption></figure>
+      <figure class="c4"><div class="f"><img src="img/m6.jpg" alt="Two friends sharing one pair of wired earphones at dusk" loading="lazy"></div><figcaption class="label">05 One earbud each</figcaption></figure>
+      <figure class="c5"><div class="f"><img src="img/m5.jpg" alt="Young man winding a disposable film camera at a picnic, friends blurred behind him" loading="lazy"></div><figcaption class="label">06 Wind, click, wait</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="idea" aria-labelledby="idea-h">
+  <div class="wrap split">
+    <div class="pic"><img src="img/v2.jpg" alt="Hands passing a plate across a dinner table" loading="lazy"></div>
+    <div class="copy">
+      <p class="label">What we make</p>
+      <h2 id="idea-h" style="margin-top:12px">Everyday things for time together.</h2>
+      <p class="lead">Good evenings get interrupted by small things.</p>
+      <p>The smoke that follows you around the fire. The cable that never reaches. The screen that lights up mid-sentence. We take them out, and leave the friction that makes it yours.</p>
+      <ul class="rules">
+        <li>It keeps the screen out of the moment.</li>
+        <li>It asks a little effort, on purpose.</li>
+        <li>It improves something that already exists.</li>
+        <li>After a week it feels normal.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band namesec" id="name" aria-labelledby="name-h">
+  <div class="wrap name">
+    <div class="pair" aria-hidden="true">
+      <div class="old"><s>w</s>rijving</div><small>Dutch for friction</small>
+      <div class="new"><b>v</b>rijving</div><small>one letter later</small>
+    </div>
+    <div class="copy">
+      <p class="label">The name</p>
+      <h2 id="name-h" style="margin-top:12px">One letter.</h2>
+      <p class="lead">In Dutch, wrijving means friction. Change the first letter and you get vrij: free.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="objects" aria-labelledby="obj-h">
+  <div class="wrap objects">
+    <div class="copy">
+      <p class="label">Coming</p>
+      <h2 id="obj-h" style="margin-top:12px">Three objects. 2027.</h2>
+      <p class="lead">For the table, the terrace and the evening.</p>
+      <p>Each starts with a moment people love and the one thing that spoils it.</p>
+    </div>
+    <div class="pic"><img src="img/v5.jpg" alt="A simple matte object with soft rounded edges on a pale grey surface" loading="lazy"></div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Made in the Netherlands.</h2>
+    <p class="founder">Founded by Bram Jeurissen, who built herQs and named Aulo.</p>
+    <div class="mail">
+      <span id="addr">hello@vrijving.com</span>
+      <button type="button" id="copy">Copy address</button>
+    </div>
+    <div class="fine"><span class="label">Vrijving</span><span class="label">Nothing between you and the moment</span><span class="label">2026</span></div>
+  </div>
+</footer>
+
+<script>
+{
+  const b=document.getElementById('copy');
+  b.addEventListener('click',async()=>{
+    const t=document.getElementById('addr').textContent;
+    try{await navigator.clipboard.writeText(t);b.textContent='Copied'}
+    catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('addr'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press copy'}
+    setTimeout(()=>b.textContent='Copy address',2200);
+  });
+}
+</script>
+</body>
+</html>
